@@ -1,0 +1,6 @@
+{
+  "name": "Al Joulan Cafeteria",
+  "description": "Official online website for Al Joulan Cafeteria in Al Ain, UAE - featuring full menu of Mathafi, Zinger burgers, porotta wraps, club sandwiches, fresh juices, Karak chai, car delivery order builder, and branch location details.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
